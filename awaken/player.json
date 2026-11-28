@@ -2,7 +2,7 @@
   "login": "thaianh20021",
   "level": 5,
   "overall": "B",
-  "overallPercentile": 0.8479456160600952,
+  "overallPercentile": 0.8504191598873985,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 1,
+      "value": 2,
       "rank": "B",
-      "percentile": 0.7912280168701755
+      "percentile": 0.817666884430308
     },
     {
       "code": "CHA",
@@ -93,7 +93,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 48
+      "value": 49
     },
     {
       "id": "raider",
@@ -118,7 +118,7 @@
     {
       "id": "star-collector",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "beacon",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 47
+      "value": 48
     },
     {
       "id": "daily-grinder",
@@ -158,12 +158,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 39
+      "value": 41
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 4
+      "value": 5
     },
     {
       "id": "escape-artist",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 3,
@@ -420,10 +425,11 @@
       }
     ],
     "perfectDays": 3,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
-    "questsDone": 39,
+    "questsDone": 41,
     "bosses": [
+      "2026-11-23",
       "2026-11-16",
       "2026-11-02",
       "2026-10-12",
@@ -441,5 +447,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-28T00:31:13.323Z"
+  "syncedAt": "2026-11-28T22:44:17.061Z"
 }
