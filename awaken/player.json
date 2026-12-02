@@ -2,7 +2,7 @@
   "login": "thaianh20021",
   "level": 5,
   "overall": "B",
-  "overallPercentile": 0.8483117974950123,
+  "overallPercentile": 0.8565450576355069,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 69,
+      "value": 71,
       "rank": "D",
-      "percentile": 0.5895141719894662
+      "percentile": 0.5964641287983949
     },
     {
       "code": "AGI",
-      "value": 7,
+      "value": 8,
       "rank": "B",
-      "percentile": 0.7814694279652441
+      "percentile": 0.7958033158140236
     },
     {
       "code": "INT",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 11,
+      "value": 12,
       "rank": "S",
-      "percentile": 0.9499142157630279
+      "percentile": 0.9612128887423135
     },
     {
       "code": "LUK",
@@ -43,9 +43,9 @@
     },
     {
       "code": "CHA",
-      "value": 1,
+      "value": 2,
       "rank": "C",
-      "percentile": 0.6689367771328458
+      "percentile": 0.7154979269401185
     }
   ],
   "events": [
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 69
+      "value": 71
     },
     {
       "id": "unbroken",
@@ -86,7 +86,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 39
+      "value": 38
     },
     {
       "id": "early-bird",
@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 23
+      "value": 22
     },
     {
       "id": "gate-opener",
@@ -116,7 +116,7 @@
     {
       "id": "healer",
       "tier": 0,
-      "value": 0
+      "value": 1
     },
     {
       "id": "polyglot",
@@ -131,7 +131,7 @@
     {
       "id": "beacon",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "guild-hopper",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 48
+      "value": 49
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 43
+      "value": 45
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-30",
         "cleared": 1,
@@ -445,7 +450,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 43,
+    "questsDone": 45,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -465,5 +470,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-01T07:41:19.848Z"
+  "syncedAt": "2026-12-02T14:24:49.200Z"
 }
