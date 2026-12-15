@@ -76,27 +76,6 @@
       "from": "1",
       "to": "2",
       "at": "2026-12-10T06:48:13.476Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "5",
-      "to": "6",
-      "at": "2026-12-08T05:39:55.038Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "flawless",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:39:55.038Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "quest-hunter",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:39:55.038Z"
     }
   ],
   "achievements": [
@@ -228,6 +207,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-13",
         "cleared": 0,
@@ -522,11 +506,6 @@
         "date": "2026-10-15",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-14",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 4,
@@ -554,5 +533,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-14T07:01:25.328Z"
+  "syncedAt": "2026-12-15T13:16:43.696Z"
 }
