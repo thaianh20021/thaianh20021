@@ -1,8 +1,8 @@
 {
   "login": "thaianh20021",
   "level": 6,
-  "overall": "A",
-  "overallPercentile": 0.8702071448877607,
+  "overall": "B",
+  "overallPercentile": 0.8627665938465157,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 75,
-      "rank": "C",
-      "percentile": 0.6097290013325241
+      "value": 70,
+      "rank": "D",
+      "percentile": 0.5930166911402132
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 12,
+      "value": 11,
       "rank": "S",
-      "percentile": 0.9612128887423135
+      "percentile": 0.9499142157630279
     },
     {
       "code": "LUK",
@@ -49,6 +49,20 @@
     }
   ],
   "events": [
+    {
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "A",
+      "to": "B",
+      "at": "2026-12-16T07:59:47.803Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "STR",
+      "from": "C",
+      "to": "D",
+      "at": "2026-12-16T07:59:47.803Z"
+    },
     {
       "kind": "overall",
       "subject": "Overall rank",
@@ -97,7 +111,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 75
+      "value": 70
     },
     {
       "id": "unbroken",
@@ -107,7 +121,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 38
+      "value": 41
     },
     {
       "id": "early-bird",
@@ -117,12 +131,12 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 20
+      "value": 21
     },
     {
       "id": "gate-opener",
       "tier": 3,
-      "value": 53
+      "value": 52
     },
     {
       "id": "raider",
@@ -172,7 +186,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 53
+      "value": 52
     },
     {
       "id": "daily-grinder",
@@ -207,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 0,
@@ -501,11 +520,6 @@
         "date": "2026-10-16",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-15",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 4,
@@ -533,5 +547,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-15T13:16:43.696Z"
+  "syncedAt": "2026-12-16T07:59:47.803Z"
 }
