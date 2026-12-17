@@ -66,7 +66,7 @@ Currently looking for intern/fresher opportunities as an **AI Engineer** or in *
 <img src="awaken/rune-str-dark.svg" width="24%" alt="STR: rank D">
 <img src="awaken/rune-agi-dark.svg" width="24%" alt="AGI: rank B">
 <img src="awaken/rune-int-dark.svg" width="24%" alt="INT: rank E">
-<img src="awaken/rune-vit-dark.svg" width="24%" alt="VIT: rank S">
+<img src="awaken/rune-vit-dark.svg" width="24%" alt="VIT: rank A">
 </p>
 
 <p align="center">
