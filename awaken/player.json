@@ -69,13 +69,6 @@
       "from": "C",
       "to": "D",
       "at": "2026-12-16T07:59:47.803Z"
-    },
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "B",
-      "to": "A",
-      "at": "2026-12-11T08:30:57.969Z"
     }
   ],
   "achievements": [
@@ -187,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 63
+      "value": 64
     },
     {
       "id": "boss-slayer",
@@ -207,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-18",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-17",
         "cleared": 2,
@@ -501,17 +499,12 @@
         "date": "2026-10-19",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-18",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 4,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 63,
+    "questsDone": 64,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -533,5 +526,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-17T21:09:51.388Z"
+  "syncedAt": "2026-12-18T21:06:24.702Z"
 }
