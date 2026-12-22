@@ -2,7 +2,7 @@
   "login": "thaianh20021",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8591354152079218,
+  "overallPercentile": 0.8622096940454383,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 2,
+      "value": 3,
       "rank": "B",
-      "percentile": 0.817666884430308
+      "percentile": 0.8392329308802627
     },
     {
       "code": "CHA",
@@ -140,7 +140,7 @@
     {
       "id": "star-collector",
       "tier": 0,
-      "value": 2
+      "value": 3
     },
     {
       "id": "beacon",
@@ -180,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 65
+      "value": 66
     },
     {
       "id": "boss-slayer",
@@ -200,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 0,
@@ -494,17 +499,12 @@
         "date": "2026-10-23",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-22",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 4,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 65,
+    "questsDone": 66,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -526,5 +526,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-21T23:32:12.600Z"
+  "syncedAt": "2026-12-22T21:54:19.482Z"
 }
