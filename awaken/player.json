@@ -2,20 +2,20 @@
   "login": "thaianh20021",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8622096940454383,
+  "overallPercentile": 0.8683362735032538,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
     "element": "Arcane",
     "from": "Python"
   },
-  "title": "The Collector",
+  "title": "Night Owl",
   "stats": [
     {
       "code": "STR",
-      "value": 69,
+      "value": 72,
       "rank": "D",
-      "percentile": 0.5895141719894662
+      "percentile": 0.5998578142364807
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 10,
-      "rank": "A",
-      "percentile": 0.9348315269247548
+      "value": 11,
+      "rank": "S",
+      "percentile": 0.9499142157630279
     },
     {
       "code": "LUK",
@@ -49,6 +49,27 @@
     }
   ],
   "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "A",
+      "to": "S",
+      "at": "2026-12-29T01:02:42.598Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "night-owl",
+      "from": "2",
+      "to": "3",
+      "at": "2026-12-29T01:02:42.598Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "diligent",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-29T01:02:42.598Z"
+    },
     {
       "kind": "achievement",
       "subject": "escape-artist",
@@ -76,7 +97,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 69
+      "value": 72
     },
     {
       "id": "unbroken",
@@ -85,8 +106,8 @@
     },
     {
       "id": "night-owl",
-      "tier": 2,
-      "value": 42
+      "tier": 3,
+      "value": 45
     },
     {
       "id": "early-bird",
@@ -96,12 +117,12 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 23
+      "value": 22
     },
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 45
+      "value": 46
     },
     {
       "id": "raider",
@@ -121,7 +142,7 @@
     {
       "id": "polyglot",
       "tier": 2,
-      "value": 6
+      "value": 5
     },
     {
       "id": "star-collector",
@@ -150,8 +171,8 @@
     },
     {
       "id": "diligent",
-      "tier": 0,
-      "value": 48
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "daily-grinder",
@@ -166,7 +187,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 67
+      "value": 68
     },
     {
       "id": "boss-slayer",
@@ -186,6 +207,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 1,
@@ -480,17 +506,12 @@
         "date": "2026-10-29",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-28",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 4,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 67,
+    "questsDone": 68,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -512,5 +533,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-27T21:25:17.939Z"
+  "syncedAt": "2026-12-29T01:02:42.598Z"
 }
